@@ -1,0 +1,17 @@
+# Backend - Spring Boot
+backend/target/
+backend/.idea/
+backend/*.iml
+
+# Frontend
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+
+# Env / secrets
+.env
+application.properties
+application.yml
+
+# OS
+.DS_Store
